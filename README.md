@@ -1,42 +1,42 @@
-<h2 align="center">🚀 Matheus Alves |  Engenheiro de Software</h2>
+<h1 align="center">Matheus Alves</h1>
 
-###
+<p align="center">
+  <strong>Engenheiro de Software</strong> · Brasília, DF<br>
+  PHP/Laravel · WordPress · Node.js · React · Vue · AWS
+</p>
 
-<h3 align="center">📌 Tecnologias</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheusalveso/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://matheus-alves.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-222222?style=for-the-badge" alt="Portfólio"></a>
+</p>
 
-###
+## Sobre mim
 
-<br clear="both">
+Desenvolvo para a web desde 2018 e hoje sou engenheiro de software na **Hands On**. Trabalho com sistemas escaláveis, microsserviços e APIs REST/GraphQL, do back-end ao front-end, além de Docker, AWS e CI/CD.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="30" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="30" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-</div>
+- 🔭 No dia a dia: Laravel, Node.js, React e WordPress (headless e tradicional)
+- ⚡ Gosto de resolver gargalos de performance: queries, cache e integrações
+- 🤖 Também me interesso por IA: machine learning, LLMs e LangChain
+- 🎓 Análise e Desenvolvimento de Sistemas (UNIPLAN) e pós-graduação em Segurança da Informação (Gran)
+- 🌎 Português (nativo), espanhol (C2) e inglês (B2)
 
-###
+## Tecnologias
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=matthaiosalves&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=matthaiosalves&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,express,python,react,nextjs,vue,graphql,postgres,mysql,mongodb,redis,docker,aws,githubactions&perline=10" alt="PHP, Laravel, WordPress, JavaScript, TypeScript, Node.js, Express, Python, React, Next.js, Vue, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS e GitHub Actions">
+</p>
 
-###
+## Projetos em destaque
 
-<br clear="both">
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [wp-performance-theme](https://github.com/matthaiosalves/wp-performance-theme) | Tema WordPress focado em performance, com CLI que gera blocos Gutenberg | ACF PRO, Tailwind, Vite |
+| [app-demandas](https://github.com/matthaiosalves/app-demandas) | Gestão de categorias e demandas, com API REST e instalação por um comando | Laravel |
+| [vlibras-wordpress](https://github.com/matthaiosalves/vlibras-wordpress) | Plugin que leva o VLibras (tradução para Libras) a sites WordPress | PHP, WordPress |
+| [QuicklyPHPMailer](https://github.com/matthaiosalves/QuicklyPHPMailer) | Envio de e-mails sem depender do PHPMailer embutido no WordPress | PHP, WordPress |
 
-<img src="https://raw.githubusercontent.com/matthaiosalves/matthaiosalves/output/snake.svg" alt="Snake animation" />
+## Atividade
 
-###
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matthaiosalves/matthaiosalves/output/snake.svg" alt="Animação da cobrinha percorrendo o gráfico de contribuições">
+</p>
