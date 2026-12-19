@@ -1,7 +1,7 @@
 <h1 align="center">Matheus Alves</h1>
 
 <p align="center">
-  <strong>Engenheiro de Software</strong> · Brasília, DF<br>
+  <strong>Engenheiro de Software Sênior</strong> · Brasília, DF<br>
   PHP/Laravel · WordPress · Node.js · React · Vue · AWS
 </p>
 
@@ -12,18 +12,30 @@
 
 ## Sobre mim
 
-Desenvolvo para a web desde 2018 e hoje sou engenheiro de software na **Hands On**. Trabalho com sistemas escaláveis, microsserviços e APIs REST/GraphQL, do back-end ao front-end, além de Docker, AWS e CI/CD.
+Desenvolvo aplicações escaláveis e performáticas com PHP, JavaScript e Python, com foco em eficiência, segurança e escalabilidade.
 
-- 🔭 No dia a dia: Laravel, Node.js, React e WordPress (headless e tradicional)
-- ⚡ Gosto de resolver gargalos de performance: queries, cache e integrações
-- 🤖 Também me interesso por IA: machine learning, LLMs e LangChain
-- 🎓 Análise e Desenvolvimento de Sistemas (UNIPLAN) e pós-graduação em Segurança da Informação (Gran)
+- 🎓 Mestrando em **Modelagem Computacional e Sistemas** na Unimontes (2026–2028)
+- 📊 Ciência de dados, estatística aplicada, machine learning e LLMs com LangChain
+- 🧮 Otimização matemática e pesquisa operacional com Gurobi (programação linear e inteira)
+- 📚 Análise e Desenvolvimento de Sistemas (UNIPLAN) e pós-graduação em Segurança da Informação (Gran)
 - 🌎 Português (nativo), espanhol (C2) e inglês (B2)
+- 🥋 Fora do código: jiu-jitsu, futebol e projetos pessoais
+
+## Especialidades
+
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Back-end | PHP (Laravel, CakePHP, WordPress), Node.js, Python, APIs REST e GraphQL, JWT, OAuth |
+| Front-end | React, Vue, Nuxt, TypeScript, Tailwind CSS, Bootstrap |
+| Dados | MySQL, PostgreSQL, MongoDB, Redis |
+| Infra e DevOps | Docker, AWS (S3, EC2, Lambda, SQS, SNS, RDS), Nginx, GitHub Actions, GitLab CI |
+| Arquitetura | Microsserviços, MVC, MVVM, SOLID, Clean Code, Design Patterns |
+| Otimização e IA | Modelagem matemática, Gurobi integrado a Laravel e Python, LangChain |
 
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,express,python,react,nextjs,vue,graphql,postgres,mysql,mongodb,redis,docker,aws,githubactions&perline=10" alt="PHP, Laravel, WordPress, JavaScript, TypeScript, Node.js, Express, Python, React, Next.js, Vue, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS e GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,express,python,react,nextjs,vue,nuxtjs,tailwind,bootstrap,graphql,postgres,mysql,mongodb,redis,docker,aws,nginx,githubactions,gitlab&perline=10" alt="PHP, Laravel, WordPress, JavaScript, TypeScript, Node.js, Express, Python, React, Next.js, Vue, Nuxt, Tailwind CSS, Bootstrap, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, Nginx, GitHub Actions e GitLab">
 </p>
 
 ## Projetos em destaque
