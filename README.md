@@ -21,6 +21,12 @@ Desenvolvo aplicações escaláveis e performáticas com PHP, JavaScript e Pytho
 - 🌎 Português (nativo), espanhol (C2) e inglês (B2)
 - 🥋 Fora do código: jiu-jitsu, futebol e projetos pessoais
 
+## 🌟 Contribuição open source
+
+> **[Jetpack (Automattic): links personalizados no bloco de Slideshow](https://github.com/Automattic/jetpack/issues/29305)**
+>
+> Propus uma solução em PHP e JavaScript, com ACF, para adicionar links aos slides, algo que o bloco não oferecia. A equipe do Jetpack agradeceu a contribuição e a referenciou na [discussão original da funcionalidade](https://github.com/Automattic/jetpack/issues/13760).
+
 ## Especialidades
 
 | Área | Tecnologias e práticas |
