@@ -46,6 +46,25 @@ Desenvolvo aplicações escaláveis e performáticas com PHP, JavaScript e Pytho
 
 ## Projetos em destaque
 
+### 🚒 [Painel de Ocorrências dos Bombeiros do Paraná](https://github.com/matthaiosalves/sistema-de-emergencias-CBMPR)
+
+Projeto pessoal que coleta as ocorrências publicadas pelos Bombeiros, mostra tudo em tempo real e guarda o histórico para análise. Roda inteiro na máquina local, com Docker.
+
+<p align="center">
+  <a href="https://github.com/matthaiosalves/sistema-de-emergencias-CBMPR"><img src="https://raw.githubusercontent.com/matthaiosalves/sistema-de-emergencias-CBMPR/main/docs/imagens/painel.png" alt="Painel de ocorrências com indicadores, gráficos e lista em tempo real" width="820"></a>
+</p>
+
+- **Pipeline de dados:** coleta a cada 90 s, atualização ao vivo por SSE, PostgreSQL e um ano de histórico carregado
+- **Engenharia de dados:** modelagem com dbt e testes de dados, dashboards no Metabase
+- **Ciência de dados:** previsão por cidade e hora comparando Poisson e gradient boosting, com o erro medido
+- **Otimização:** bases de ambulância por cobertura máxima (programação inteira)
+- **Produto:** alertas, Discord, mapa, relatórios em PDF e planilha, tema claro e escuro
+- **Qualidade:** cenários em Gherkin, testes de unidade e de tela com Playwright
+
+<sub>Node.js · Python · PostgreSQL · dbt · scikit-learn · SciPy · Metabase · Docker · Playwright. Não é um sistema oficial; a imagem usa dados fictícios.</sub>
+
+### Outros projetos
+
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [wp-performance-theme](https://github.com/matthaiosalves/wp-performance-theme) | Tema WordPress focado em performance, com CLI que gera blocos Gutenberg | ACF PRO, Tailwind, Vite |
