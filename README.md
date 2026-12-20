@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Desenvolvo aplicações escaláveis e performáticas com PHP, JavaScript e Python, com foco em eficiência, segurança e escalabilidade.
+Sou engenheiro de software e gosto de levar um problema do começo ao fim: entender a regra de negócio, desenhar a solução, escrever o código com testes e colocar para rodar. No dia a dia trabalho com PHP/Laravel, WordPress, Node.js e front-end em React e Vue. No mestrado, estou me aprofundando em **ciência de dados e otimização**, e aplico o que estudo em projetos como o painel logo abaixo.
 
 - 🎓 Mestrando em **Modelagem Computacional e Sistemas** na Unimontes (2026–2028)
 - 📊 Ciência de dados, estatística aplicada, machine learning e LLMs com LangChain
@@ -20,29 +20,6 @@ Desenvolvo aplicações escaláveis e performáticas com PHP, JavaScript e Pytho
 - 📚 Análise e Desenvolvimento de Sistemas (UNIPLAN) e pós-graduação em Segurança da Informação (Gran)
 - 🌎 Português (nativo), espanhol (C2) e inglês (B2)
 - 🥋 Fora do código: jiu-jitsu, futebol e projetos pessoais
-
-## 🌟 Contribuição open source
-
-> **[Jetpack (Automattic): links personalizados no bloco de Slideshow](https://github.com/Automattic/jetpack/issues/29305)**
->
-> Propus uma solução em PHP e JavaScript, com ACF, para adicionar links aos slides, algo que o bloco não oferecia. A equipe do Jetpack agradeceu a contribuição e a referenciou na [discussão original da funcionalidade](https://github.com/Automattic/jetpack/issues/13760).
-
-## Especialidades
-
-| Área | Tecnologias e práticas |
-| --- | --- |
-| Back-end | PHP (Laravel, CakePHP, WordPress), Node.js, Python, APIs REST e GraphQL, JWT, OAuth |
-| Front-end | React, Vue, Nuxt, TypeScript, Tailwind CSS, Bootstrap |
-| Dados | MySQL, PostgreSQL, MongoDB, Redis |
-| Infra e DevOps | Docker, AWS (S3, EC2, Lambda, SQS, SNS, RDS), Nginx, GitHub Actions, GitLab CI |
-| Arquitetura | Microsserviços, MVC, MVVM, SOLID, Clean Code, Design Patterns |
-| Otimização e IA | Modelagem matemática, Gurobi integrado a Laravel e Python, LangChain |
-
-## Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,express,python,react,nextjs,vue,nuxtjs,tailwind,bootstrap,graphql,postgres,mysql,mongodb,redis,docker,aws,nginx,githubactions,gitlab&perline=10" alt="PHP, Laravel, WordPress, JavaScript, TypeScript, Node.js, Express, Python, React, Next.js, Vue, Nuxt, Tailwind CSS, Bootstrap, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, Nginx, GitHub Actions e GitLab">
-</p>
 
 ## Projetos em destaque
 
@@ -71,6 +48,29 @@ Projeto pessoal que coleta as ocorrências publicadas pelos Bombeiros, mostra tu
 | [app-demandas](https://github.com/matthaiosalves/app-demandas) | Gestão de categorias e demandas, com API REST e instalação por um comando | Laravel |
 | [vlibras-wordpress](https://github.com/matthaiosalves/vlibras-wordpress) | Plugin que leva o VLibras (tradução para Libras) a sites WordPress | PHP, WordPress |
 | [QuicklyPHPMailer](https://github.com/matthaiosalves/QuicklyPHPMailer) | Envio de e-mails sem depender do PHPMailer embutido no WordPress | PHP, WordPress |
+
+## 🌟 Contribuição open source
+
+> **[Jetpack (Automattic): links personalizados no bloco de Slideshow](https://github.com/Automattic/jetpack/issues/29305)**
+>
+> Propus uma solução em PHP e JavaScript, com ACF, para adicionar links aos slides, algo que o bloco não oferecia. A equipe do Jetpack agradeceu a contribuição e a referenciou na [discussão original da funcionalidade](https://github.com/Automattic/jetpack/issues/13760).
+
+## Especialidades
+
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Back-end | PHP (Laravel, CakePHP, WordPress), Node.js, Python, APIs REST e GraphQL, JWT, OAuth |
+| Front-end | React, Vue, Nuxt, TypeScript, Tailwind CSS, Bootstrap |
+| Dados | MySQL, PostgreSQL, MongoDB, Redis |
+| Infra e DevOps | Docker, AWS (S3, EC2, Lambda, SQS, SNS, RDS), Nginx, GitHub Actions, GitLab CI |
+| Arquitetura | Microsserviços, MVC, MVVM, SOLID, Clean Code, Design Patterns |
+| Otimização e IA | Modelagem matemática, Gurobi integrado a Laravel e Python, LangChain |
+
+## Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,js,ts,nodejs,express,python,react,nextjs,vue,nuxtjs,tailwind,bootstrap,graphql,postgres,mysql,mongodb,redis,docker,aws,nginx,githubactions,gitlab&perline=10" alt="PHP, Laravel, WordPress, JavaScript, TypeScript, Node.js, Express, Python, React, Next.js, Vue, Nuxt, Tailwind CSS, Bootstrap, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Docker, AWS, Nginx, GitHub Actions e GitLab">
+</p>
 
 ## Atividade
 
