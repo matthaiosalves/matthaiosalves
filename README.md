@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Engenheiro de Software Sênior</strong> · Brasília, DF<br>
-  PHP/Laravel · WordPress · Node.js · React · Vue · AWS
+  Arquitetura · Desempenho · Otimização · Sistemas de alta escalabilidade · IA
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   <a href="https://matheus-alves.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-222222?style=for-the-badge" alt="Portfólio"></a>
 </p>
 
-Engenheiro de software com mais de oito anos construindo aplicações web, do entendimento da regra de negócio à entrega em produção. Trabalho com PHP/Laravel, WordPress, Node.js e front-end em React e Vue, e me interesso por performance, arquitetura de serviços e acessibilidade.
+Engenheiro de software sênior com foco em arquitetura, desempenho e otimização, e na modelagem de sistemas de alta escalabilidade. Há mais de oito anos levo aplicações web do entendimento da regra de negócio à entrega em produção, com PHP/Laravel, WordPress, Node.js e front-end em React e Vue. Uso IA de forma intensa no meu trabalho de engenharia e em soluções com LLMs.
 
 Faço mestrado em Modelagem Computacional e Sistemas na Unimontes (2026–2028), com foco em otimização matemática e ciência de dados, que aplico em projetos como o painel logo abaixo.
 
