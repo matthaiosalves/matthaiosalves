@@ -24,14 +24,16 @@ Projeto pessoal que coleta as ocorrências publicadas pelos Bombeiros, mostra tu
   <a href="https://github.com/matthaiosalves/sistema-de-emergencias-CBMPR"><img src="https://raw.githubusercontent.com/matthaiosalves/sistema-de-emergencias-CBMPR/main/docs/imagens/painel.png" alt="Painel de ocorrências com indicadores, gráficos e lista em tempo real" width="820"></a>
 </p>
 
-- **Pipeline de dados:** coleta a cada 90 s, atualização ao vivo por SSE, PostgreSQL e um ano de histórico carregado
+- **Pipeline de dados:** coleta a cada poucos segundos (configurável, mínimo de 10 s), atualização ao vivo por SSE, PostgreSQL e histórico de mais de um ano, com recarga automática dos dias sem coleta
 - **Engenharia de dados:** modelagem com dbt e testes de dados, dashboards no Metabase
-- **Machine learning:** previsão com clima, retreinada a cada 6 h, com acertos e erros medidos (43 de 60 dias simulados a até 10% do real)
-- **Otimização:** bases de ambulância por cobertura máxima (programação inteira)
-- **Produto:** alertas, Discord, mapa, relatórios em PDF e planilha, comparação por habitante, tema claro e escuro
-- **Qualidade:** cenários em Gherkin, testes de unidade e de tela com Playwright
+- **Machine learning:** previsão diária com clima (Open-Meteo), faixa de confiança de 80%, retreino a cada 6 h e acertos e erros medidos (43 de 60 dias simulados a até 10% do real). Previsão por cidade, por hora e por tipo de ocorrência, com explicação de cada fator por SHAP e um aviso quando o modelo perde qualidade
+- **Acompanhamento do dia:** compara o que já aconteceu hoje com o previsto, classificando o desvio pelo ruído esperado (Poisson) para não gerar falso alarme
+- **Otimização:** bases de ambulância por cobertura máxima (programação inteira), validada no tempo: as bases são escolhidas com o passado e testadas nos últimos 60 dias
+- **Produto:** alertas que não somem até serem fechados, aba de configurações (liga e desliga o Discord, troca o webhook, muda o intervalo), mapa, busca por cidade, rua e demais campos, compartilhamento no WhatsApp, indicação de quais ocorrências já foram atualizadas, relatórios em PDF e planilha, tema claro e escuro
+- **Privacidade:** o painel nunca mostra dados das vítimas, só quantidade e gravidade
+- **Qualidade:** cenários em Gherkin, testes de unidade e de tela com Playwright (desktop, tablet e celular)
 
-<sub>Node.js · Python · PostgreSQL · dbt · scikit-learn · SciPy · Metabase · Docker · Playwright. Não é um sistema oficial; a imagem usa dados fictícios.</sub>
+<sub>Node.js · Python · PostgreSQL · dbt · scikit-learn · SHAP · SciPy · Metabase · Docker · Playwright. Não é um sistema oficial; a imagem usa dados fictícios.</sub>
 
 ### Outros projetos
 
